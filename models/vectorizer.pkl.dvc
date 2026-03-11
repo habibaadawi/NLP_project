@@ -1,0 +1,5 @@
+outs:
+- md5: 5914c49cfec99ba0af94dc6dd91040ae
+  size: 486571
+  hash: md5
+  path: vectorizer.pkl
