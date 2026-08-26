@@ -1,0 +1,14 @@
+artifact_uri: file:///Users/habibaadawi/Documents/projects/NLP_project/mlruns/933819918503425703/1f5fd983157a4822b07834bb0c5c6182/artifacts
+end_time: 1773935343658
+entry_point_name: ''
+experiment_id: '933819918503425703'
+lifecycle_stage: active
+run_id: 1f5fd983157a4822b07834bb0c5c6182
+run_name: SVM_trial_6
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1773935322172
+status: 3
+tags: []
+user_id: habibaadawi

@@ -1,0 +1,10 @@
+conllu
+gensim
+tqdm
+scikit-learn
+seaborn
+matplotlib
+nltk
+numpy
+dvc
+pandas
